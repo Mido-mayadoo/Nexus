@@ -1,6 +1,6 @@
 DISCLAIMER THIS WAS VIBECODED WITH SONNET 5.5 I WILL TRY TO REPLACE THE CODE WITH CODE MADE BY ME IN THE FUTURE BUT THIS WAS A TEST TO MAKE AN APP FOR MY PERSONAL USE 
 
-[![Download NEXUS for Windows](https://shields.io)](https://github.com/Mido-mayadoo/Nexus/releases/download/Releases-windows/NEXUS-Setup-0.1.0.exe)
+[Download NEXUS for Windows](https://github.com/Mido-mayadoo/Nexus/releases/download/Releases-windows/NEXUS-Setup-0.1.0.exe)
 
 
 
