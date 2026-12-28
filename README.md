@@ -24,7 +24,7 @@ Automatic backups	`Documents\NEXUS Backups\` (change it in Settings → Data & b
 Diagnostics log (never contains task text)	`%APPDATA%\NEXUS\logs\`
 A damaged data file, if one is ever found	`%APPDATA%\NEXUS\damaged\` (kept, never deleted)
 ---
-The three non-negotiables
+
 1. Local-first
 One SQLite database on your disk (WAL mode, `synchronous=FULL`, foreign keys enforced). Every change is committed as you
 make it — there is no save button and nothing to lose by closing the window.
