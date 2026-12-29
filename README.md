@@ -1,7 +1,5 @@
-DISCLAIMER THIS WAS VIBECODED WITH SONNET 5.5 I WILL TRY TO REPLACE THE CODE WITH CODE MADE BY ME IN THE FUTURE BUT THIS WAS A TEST TO MAKE AN APP FOR MY PERSONAL USE 
 
-[Download NEXUS 0.1.1-alpha for Windows](https://github.com/Mido-mayadoo/Nexus/releases)
-
+[Download NEXUS 0.1.1-alpha for Windows]([https://github.com/Mido-mayadoo/Nexus/releases](https://github.com/Mido-mayadoo/Nexus/releases/tag/Nexus_0.1.1-alpha)
 
 
 NEXUS
