@@ -1,5 +1,5 @@
 
-[Download NEXUS 0.1.1-alpha for Windows]([https://github.com/Mido-mayadoo/Nexus/releases](https://github.com/Mido-mayadoo/Nexus/releases/tag/Nexus_0.1.1-alpha)
+[Download NEXUS 0.1.1-alpha for Windows](https://github.com/Mido-mayadoo/Nexus/releases/tag/Nexus_0.1.1-alpha)
 
 
 NEXUS
