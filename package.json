@@ -1,0 +1,31 @@
+{
+  "name": "nexus-planner",
+  "version": "0.1.1",
+  "description": "NEXUS \u2014 a private, local-first personal planner for Windows",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test.mjs",
+    "start": "npm run build && electron .",
+    "dist": "npm run build && electron-builder --win --x64",
+    "e2e": "npm run build && node scripts/e2e.mjs"
+  },
+  "author": "NEXUS",
+  "license": "MIT",
+  "devDependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@preact/signals": "^2.12.0",
+    "@types/node": "^22.20.8",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "lucide-static": "^1.94.0",
+    "preact": "^10.29.8",
+    "resedit": "^3.1.1",
+    "typescript": "^5.9.3"
+  },
+  "productName": "NEXUS",
+  "private": true
+}

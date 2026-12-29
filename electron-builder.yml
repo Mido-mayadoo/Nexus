@@ -1,0 +1,34 @@
+appId: com.nexus.planner
+productName: NEXUS
+copyright: Copyright © 2026 NEXUS
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - '!**/*.map'
+  - package.json
+asar: true
+electronLanguages: [en-US]
+afterPack: scripts/after-pack.cjs
+win:
+  icon: build/icon.ico
+  signAndEditExecutable: false   # rcedit needs Wine on Linux; scripts/after-pack.cjs stamps the icon and version instead
+  target:
+    - { target: nsis, arch: [x64] }
+    - { target: zip, arch: [x64] }
+  artifactName: NEXUS-${version}-portable.${ext}
+nsis:
+  oneClick: false
+  perMachine: false                      # installs for the current user: no administrator rights needed
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: NEXUS
+  uninstallDisplayName: NEXUS
+  deleteAppDataOnUninstall: false        # uninstalling NEVER deletes your tasks, notes or backups
+  runAfterFinish: true
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  artifactName: NEXUS-Setup-${version}.${ext}

@@ -1,0 +1,10 @@
+#!/usr/bin/env node
+// Stand-in for `wine` so the Windows installer can be built on Linux without Wine.
+// electron-builder only uses Wine to run a stub that writes the NSIS uninstaller; electron-builder's own
+// UninstallerReader can extract that same uninstaller from the compiled stub without executing it.
+const path = require('node:path');
+const installer = process.argv[2];
+if (!installer || !/\.exe$/i.test(installer)) { console.error('wine shim: only supports running the NSIS stub'); process.exit(1); }
+const out = path.join(path.dirname(installer), `${path.basename(installer, 'exe')}__uninstaller.exe`);
+const { UninstallerReader } = require(path.join(__dirname, '..', '..', 'node_modules', 'app-builder-lib', 'out', 'targets', 'nsis', 'nsisUtil.js'));
+UninstallerReader.exec(installer, out).then(() => process.exit(0), (e) => { console.error(e); process.exit(1); });
