@@ -17,8 +17,8 @@ Your tasks live on your computer. No account, no cloud, no subscription.
 </div>
 
 > [!WARNING]
-> **Alpha software.** NEXUS 0.1.1 is an early release and has so far been tested on Linux only, not on real Windows
-> machines. It is built to protect your data (see below), but please keep your own copy of anything important and
+> **Alpha software.** NEXUS 0.1.1 is an early release and has so far been tested on a virtual Linux machine and Windows 11 25h2(Real Machine) 
+> . It is built to protect your data (see below), but please keep your own copy of anything important and
 > [report problems](../../issues/new/choose).
 
 ## Why NEXUS
