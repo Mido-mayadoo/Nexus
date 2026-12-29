@@ -131,3 +131,6 @@ released under the MIT licence.
 ## Licence
 
 [MIT](LICENSE). Third-party components are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
+## progress
+currently working on adding Android compatibility and syncing through LOCAL Wi-Fi and adding more features to make your experience better (expect mobile version after finishing and polishing the app)
