@@ -1,0 +1,28 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping! Please don't paste personal task text. Describe the problem in general terms.
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: What did you expect instead? }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce }
+  - type: input
+    id: windows
+    attributes: { label: Windows version, placeholder: "Windows 11 23H2" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: NEXUS version, description: Settings → About, placeholder: "0.1.0" }
+    validations: { required: true }
+  - type: dropdown
+    id: install
+    attributes: { label: How did you install it?, options: [Installer, Portable zip, Built from source] }
+  - type: textarea
+    id: log
+    attributes: { label: Log (optional), description: "Settings → About → Diagnostics log. The log never contains task text, but check before pasting." }

@@ -1,6 +1,6 @@
 {
   "name": "nexus-planner",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "NEXUS \u2014 a private, local-first personal planner for Windows",
   "main": "dist/main/main.js",
   "scripts": {

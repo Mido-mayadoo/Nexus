@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:" />
+<title>NEXUS reminder</title>
+<style>
+  :root { --bg: #181d25; --line: rgba(255,255,255,.1); --text: #e6e9ee; --muted: #a3acba; --hover: #232a34; --accent: #14b8a6; --ink: #06201d; }
+  :root.light { --bg: #ffffff; --line: rgba(15,23,42,.12); --text: #14181f; --muted: #4d586a; --hover: #eef0f4; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; font: 13.5px/1.4 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif; color: var(--text); overflow: hidden; user-select: none; -webkit-font-smoothing: antialiased; }
+  #root { padding: 8px 12px 12px; display: flex; flex-direction: column; gap: 10px; }
+  .card { position: relative; overflow: hidden; background: var(--bg); border-radius: 14px; padding: 13px 14px 14px; box-shadow: 0 14px 38px rgba(0,0,0,.42), 0 0 0 1px var(--line); animation: in .22s cubic-bezier(.2,.7,.2,1); }
+  @keyframes in { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+  .top { display: flex; align-items: center; gap: 10px; }
+  .bell { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); flex: none; }
+  .titles { flex: 1; min-width: 0; } .t { font-weight: 620; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .b { color: var(--muted); font-size: 12.5px; }
+  .x { width: 24px; height: 24px; border-radius: 6px; border: 0; background: none; color: var(--muted); cursor: pointer; display: grid; place-items: center; } .x:hover { background: var(--hover); color: var(--text); }
+  .actions { display: flex; gap: 6px; margin-top: 11px; }
+  button.a { flex: 1; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; font-weight: 520; cursor: pointer; }
+  button.a:hover { background: var(--hover); } button.a.p { background: var(--accent); border-color: transparent; color: var(--ink); font-weight: 620; } button.a.p:hover { filter: brightness(1.08); }
+  .bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--accent); opacity: .55; transform-origin: left; animation: drain linear forwards; }
+  @keyframes drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) { .card { animation: none; } }
+</style>
+</head>
+<body><div id="root"></div><script src="./popup.js"></script></body>
+</html>
